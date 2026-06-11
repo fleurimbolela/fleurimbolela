@@ -6,9 +6,9 @@ Electromechanical Engineer pursuing research in Scientific Machine Learning, Phy
 
 - Scientific Machine Learning
 - Physics-Informed Neural Networks (PINNs)
-- Neural Operators : DeepONets, FNN
+- Neural Operators
 - Computational Mechanics
-- Dynamical Systems
+- Dynamical Systems Modeling
 - Energy Systems Modeling
 
 ## Current Projects
